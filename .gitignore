@@ -1,0 +1,28 @@
+# ROS 2 / colcon generated files
+build/
+install/
+log/
+
+# Runtime evidence (the frozen summary is explicitly tracked)
+results/final_batch_*/**/samples.csv
+results/final_batch_*/**/events.jsonl
+results/final_batch_*/**/*.log
+results/manual_*/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets and environment files
+.env
+.env.*
+*.key
+*.pem
