@@ -1,0 +1,49 @@
+{
+  "amcl_samples": 148,
+  "case_id": "public_03_scan_blackout",
+  "cmd_vel_samples": 871,
+  "collision_free": true,
+  "contact_samples": 0,
+  "detection_time_sec": 14.906871792998572,
+  "error_code": 0,
+  "error_message": "",
+  "fault_end_sec": 18.671655805002956,
+  "fault_injected": true,
+  "fault_start_sec": 14.168049230000179,
+  "fault_type": "scan_blackout",
+  "final_estimated_pose": [
+    7.013874340759446,
+    -5.782228937666431,
+    0.18426831566782031
+  ],
+  "final_goal_distance_m": 0.07645433957826336,
+  "final_ground_truth_pose": [
+    7.276274545441478,
+    -5.6947597940837795,
+    0.1525489933605677
+  ],
+  "final_localization_error_m": 0.2765948634668666,
+  "first_contact_wall_time_sec": null,
+  "goal": [
+    7.2,
+    -5.7,
+    0.0
+  ],
+  "goal_reissues": 1,
+  "ground_truth_samples": 1192,
+  "localization_recovered": true,
+  "max_post_fault_localization_error_m": 0.471681699223079,
+  "navigation_success": true,
+  "odom_samples": 1192,
+  "path_length_m": 14.508166813922688,
+  "recovery_attempts": 1,
+  "recovery_end_sec": 22.856158356997184,
+  "recovery_latency_sec": 7.949286563998612,
+  "recovery_start_sec": 14.908187071996508,
+  "scan_samples": 391,
+  "schema_version": 1,
+  "seed": 155921,
+  "success": true,
+  "terminal_status": 4,
+  "wall_duration_sec": 53.502564627997344
+}

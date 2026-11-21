@@ -1,0 +1,20 @@
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "case_started", "wall_time_sec": 7e-06, "ros_time_sec": 0.0, "seed": 225287}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "robot_pose_from_world_spawn", "wall_time_sec": 0.001057, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 0.762328, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 3.571629, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 6.378457, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 9.183789, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 11.989519, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 14.795023, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 17.595027, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 20.395749, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 23.197827, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 25.997881, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 28.800749, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 31.611197, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 34.42744, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 37.241282, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 40.005819, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 42.769932, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "initial_pose_published", "wall_time_sec": 45.540567, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "reference_01_sector_loss", "event": "runner_exception", "wall_time_sec": 45.926144, "ros_time_sec": 0.0, "error": "RuntimeError('initial localization did not become trustworthy')"}

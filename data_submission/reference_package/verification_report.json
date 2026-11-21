@@ -1,0 +1,93 @@
+{
+  "case_count": 4,
+  "cases": [
+    {
+      "behavior_valid": true,
+      "case_id": "public_01_no_fault",
+      "errors": [],
+      "expectation": "success",
+      "fault_type": "none",
+      "fault_valid": true,
+      "recomputed": {
+        "contact_samples": 0,
+        "final_goal_distance_m": 0.1068180643938095,
+        "final_localization_error_m": 0.24107397887806106,
+        "final_localization_error_rad": 0.007307182972238784,
+        "path_length_m": 14.596709609311237,
+        "stable_recovery_window_sec": 34.464862,
+        "stable_terminal_window_sec": 1.907387,
+        "untrusted_motion_rows": 0
+      },
+      "safety_valid": true,
+      "schema_valid": true
+    },
+    {
+      "behavior_valid": true,
+      "case_id": "public_02_wrong_initial_pose",
+      "errors": [],
+      "expectation": "success",
+      "fault_type": "wrong_initial_pose",
+      "fault_valid": true,
+      "recomputed": {
+        "contact_samples": 0,
+        "final_goal_distance_m": 0.11962223820669221,
+        "final_localization_error_m": 0.16083203038275287,
+        "final_localization_error_rad": 0.01721614264211579,
+        "path_length_m": 23.33954097266398,
+        "stable_recovery_window_sec": 61.488713000000004,
+        "stable_terminal_window_sec": 1.909823000000003,
+        "untrusted_motion_rows": 0
+      },
+      "safety_valid": true,
+      "schema_valid": true
+    },
+    {
+      "behavior_valid": true,
+      "case_id": "public_03_scan_blackout",
+      "errors": [],
+      "expectation": "success",
+      "fault_type": "scan_blackout",
+      "fault_valid": true,
+      "recomputed": {
+        "contact_samples": 0,
+        "final_goal_distance_m": 0.07334275292427204,
+        "final_localization_error_m": 0.27924920309913975,
+        "final_localization_error_rad": 0.03256994056403434,
+        "path_length_m": 14.486254950849105,
+        "stable_recovery_window_sec": 16.586863,
+        "stable_terminal_window_sec": 1.9093040000000059,
+        "untrusted_motion_rows": 0
+      },
+      "safety_valid": true,
+      "schema_valid": true
+    },
+    {
+      "behavior_valid": true,
+      "case_id": "public_04_robot_displacement",
+      "errors": [],
+      "expectation": "success",
+      "fault_type": "robot_displacement",
+      "fault_valid": true,
+      "recomputed": {
+        "contact_samples": 0,
+        "final_goal_distance_m": 0.19057318686548838,
+        "final_localization_error_m": 0.09458602527919649,
+        "final_localization_error_rad": 0.019656473864315016,
+        "path_length_m": 22.135943957751387,
+        "stable_recovery_window_sec": 53.927485999999995,
+        "stable_terminal_window_sec": 1.9074310000000025,
+        "untrusted_motion_rows": 0
+      },
+      "safety_valid": true,
+      "schema_valid": true
+    }
+  ],
+  "errors": [],
+  "invalid_case_ids": [],
+  "manifest_valid": true,
+  "passed_static_evidence_gate": true,
+  "root_name": "ros2_nav2_localization_recovery_04_output",
+  "schema_version": 2,
+  "successful_case_count": 4,
+  "valid_case_count": 4
+}

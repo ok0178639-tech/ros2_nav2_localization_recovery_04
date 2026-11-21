@@ -1,0 +1,9 @@
+{"schema_version": 1, "case_id": "public_01_no_fault", "event": "case_started", "wall_time_sec": 7e-06, "ros_time_sec": 0.0, "seed": 104729}
+{"schema_version": 1, "case_id": "public_01_no_fault", "event": "robot_pose_from_world_spawn", "wall_time_sec": 0.000444, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "public_01_no_fault", "event": "initial_pose_published", "wall_time_sec": 0.170485, "ros_time_sec": 2.372, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "public_01_no_fault", "event": "initial_pose_published", "wall_time_sec": 2.190626, "ros_time_sec": 4.319, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "public_01_no_fault", "event": "navigation_goal_rejected_while_starting", "wall_time_sec": 2.371794, "ros_time_sec": 4.503, "count": 1}
+{"schema_version": 1, "case_id": "public_01_no_fault", "event": "navigation_goal_accepted", "wall_time_sec": 3.419613, "ros_time_sec": 5.493, "goal": [7.3, -5.8, 0.0]}
+{"schema_version": 1, "case_id": "public_01_no_fault", "event": "navigation_terminal_observed", "wall_time_sec": 37.531502, "ros_time_sec": 36.176, "terminal_status": 4}
+{"schema_version": 1, "case_id": "public_01_no_fault", "event": "terminal_stability_confirmed", "wall_time_sec": 39.531622, "ros_time_sec": 37.958, "duration_sec": 2.000008973001968, "goal_distance_m": 0.1068180643938095}
+{"schema_version": 1, "case_id": "public_01_no_fault", "event": "case_finished", "wall_time_sec": 39.665597, "ros_time_sec": 37.968, "success": true}

@@ -1,0 +1,3 @@
+reference_01_sector_loss 0
+reference_02_unrecoverable_blackout 2
+reference_03_contact_positive 2

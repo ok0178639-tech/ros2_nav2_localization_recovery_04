@@ -112,6 +112,7 @@ class RecoverySupervisor(Node):
         self.declare_parameter('sector_nan_run_ratio', 0.18)
         self.declare_parameter('stable_recovery_sec', 4.0)
         self.declare_parameter('maximum_recovery_sec', 42.0)
+        self.declare_parameter('post_recovery_cooldown_sec', 6.0)
         map_yaml = str(self.get_parameter('map_yaml').value)
         if not map_yaml:
             raise ValueError('map_yaml is required')
@@ -126,6 +127,8 @@ class RecoverySupervisor(Node):
             self.get_parameter('sector_nan_run_ratio').value)
         self._stable_recovery_sec = float(self.get_parameter('stable_recovery_sec').value)
         self._maximum_recovery_sec = float(self.get_parameter('maximum_recovery_sec').value)
+        self._post_recovery_cooldown_sec = float(
+            self.get_parameter('post_recovery_cooldown_sec').value)
 
         self._pose = None
         self._scan = None
@@ -150,6 +153,7 @@ class RecoverySupervisor(Node):
         self._last_recovery_odom_yaw = None
         self._recovery_rotation = 0.0
         self._sector_saved_pose = None
+        self._recovery_completed_monotonic = None
 
         self._event_publisher = self.create_publisher(String, '/recovery/state', 10)
         self._diagnostic_publisher = self.create_publisher(String, '/recovery/diagnostics', 10)
@@ -399,6 +403,16 @@ class RecoverySupervisor(Node):
                 self._start_recovery('scan_sector_loss')
                 self._publish_stop()
                 return
+            # AMCL and both costmaps need a short settling period after a
+            # successful global correction.  Without this hysteresis, stale
+            # pre-recovery scan scores can immediately trigger another global
+            # recovery on CPU-only hosts and cause repeated goal cancellation.
+            if (
+                    self._recovery_completed_monotonic is not None
+                    and now_monotonic - self._recovery_completed_monotonic
+                    < self._post_recovery_cooldown_sec):
+                self._mismatch_count = max(0, self._mismatch_count - 2)
+                return
             if self._last_score is not None and self._last_score < self._mismatch_threshold:
                 self._mismatch_count += 1
             else:
@@ -460,6 +474,9 @@ class RecoverySupervisor(Node):
                 self._publish_stop()
                 self._clear_costmaps()
                 self._mismatch_count = 0
+                self._sector_loss_count = 0
+                self._score_history.clear()
+                self._recovery_completed_monotonic = now_monotonic
                 self._transition('RECOVERED', 'scan_map_consistency_restored')
                 self._transition('NORMAL', 'recovery_complete')
         else:

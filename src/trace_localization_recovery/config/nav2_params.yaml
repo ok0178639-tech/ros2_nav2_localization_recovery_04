@@ -44,8 +44,11 @@ bt_navigator:
     robot_base_frame: base_link
     odom_topic: /odom
     bt_loop_duration: 10
-    default_server_timeout: 20
-    wait_for_service_timeout: 1000
+    # CPU-only Gazebo hosts can briefly delay the planner/controller action
+    # acknowledgement.  Twenty milliseconds caused nondeterministic BT aborts
+    # even though all lifecycle servers were healthy and became responsive.
+    default_server_timeout: 1000
+    wait_for_service_timeout: 5000
     action_server_result_timeout: 900.0
     navigators: ["navigate_to_pose", "navigate_through_poses"]
     navigate_to_pose:

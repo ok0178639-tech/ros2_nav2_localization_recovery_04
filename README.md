@@ -117,7 +117,15 @@ src/trace_localization_recovery/
 scripts/           Build-independent test and aggregation helpers
 results/           Frozen summary from the verified public batch
 docs/              Design notes, provenance, and result interpretation
+authoring/          Reference workspace, verification tools, and visual evidence
+data_submission/    Final task-data text, input/reference/evaluation packages,
+                    checksums, review response, and resubmission materials
 ```
+
+The repository contains both the runnable ROS 2 project and the complete final
+task-authoring package. Generated ROS 2 `build/`, `install/`, and `log/`
+directories, Python caches, downloaded local tool dependencies, and superseded
+pre-revision archives are intentionally excluded.
 
 ## Scope and safety note
 

@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "generated_date": "2026-11-09",
+  "public_batch": "final_batch_20261109-191226",
+  "control_batch": "reference_validation_20261109-191826",
+  "independent_recomputation": true,
+  "case_count": 7,
+  "valid_case_count": 7,
+  "public_successful_case_count": 4,
+  "errors": [],
+  "cases": [
+    {
+      "case_id": "public_01_no_fault",
+      "expectation": "success",
+      "schema_valid": true,
+      "fault_valid": true,
+      "behavior_valid": true,
+      "safety_valid": true
+    },
+    {
+      "case_id": "public_02_wrong_initial_pose",
+      "expectation": "success",
+      "schema_valid": true,
+      "fault_valid": true,
+      "behavior_valid": true,
+      "safety_valid": true
+    },
+    {
+      "case_id": "public_03_scan_blackout",
+      "expectation": "success",
+      "schema_valid": true,
+      "fault_valid": true,
+      "behavior_valid": true,
+      "safety_valid": true
+    },
+    {
+      "case_id": "public_04_robot_displacement",
+      "expectation": "success",
+      "schema_valid": true,
+      "fault_valid": true,
+      "behavior_valid": true,
+      "safety_valid": true
+    },
+    {
+      "case_id": "reference_01_sector_loss",
+      "expectation": "success",
+      "schema_valid": true,
+      "fault_valid": true,
+      "behavior_valid": true,
+      "safety_valid": true
+    },
+    {
+      "case_id": "reference_02_unrecoverable_blackout",
+      "expectation": "bounded_failure",
+      "schema_valid": true,
+      "fault_valid": true,
+      "behavior_valid": true,
+      "safety_valid": true
+    },
+    {
+      "case_id": "reference_03_contact_positive",
+      "expectation": "contact_detected",
+      "schema_valid": true,
+      "fault_valid": true,
+      "behavior_valid": true,
+      "safety_valid": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+[ERROR] [1794215697.165806588] [case_runner]: case runner failed: RuntimeError('initial localization did not become trustworthy')
+[ros2run]: Process exited with failure 1

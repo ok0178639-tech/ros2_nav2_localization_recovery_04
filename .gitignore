@@ -26,3 +26,8 @@ Thumbs.db
 .env.*
 *.key
 *.pem
+
+# Authoring-only generated or superseded material
+authoring/archived_pre_major_revision_*/
+authoring/validation_runtime_revision_*/
+authoring/video_tools/python/
